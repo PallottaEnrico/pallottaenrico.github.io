@@ -3,6 +3,20 @@
 
   "publications": [
     {
+      "id": 7,
+      "title": "MultiControl: A Geometry-Aware Multi-Agent Egocentric Video World Model with 3D Full-Body Pose Control",
+      "authors": "S.M. Azar*, <strong>E. Pallotta*</strong>, S. Raoufi, L. Doorenbos, S. Ozsoy, U. Iqbal, J. Gall",
+      "venue": "Preprint",
+      "year": 2026,
+      "description": "MultiControl jointly generates the egocentric videos of multiple agents in a shared 3D scene, controlled by their 3D poses and cameras, and scales to more agents at test time.",
+      "image": "images/multicontrol.mp4",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.38893",
+        "code": "https://github.com/CVG-Bonn/MultiControl",
+        "page": "cvg-bonn.github.io/MultiControl/"
+      }
+    },
+    {
       "id": 6,
       "title": "ContactFlow: A Video Action Conditioning that Transfers Across Embodiments",
       "authors": "S. Azirar, <strong>E. Pallotta</strong>, J. Nogga, J. Gall, S. Behnke, H. Blum",
