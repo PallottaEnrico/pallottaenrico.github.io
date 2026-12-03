@@ -575,6 +575,10 @@ section {
     min-width: 70px;
 }
 
+.news-text .amazon-brand {
+    color: #FF9900;
+}
+
 .news-text {
     color: var(--color-text-secondary);
 }
